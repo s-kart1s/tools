@@ -1,1 +1,2 @@
 pydub>=0.25.1
+audioop-lts>=0.2.1  # Python 3.13+ で audioop が廃止されたため必要
